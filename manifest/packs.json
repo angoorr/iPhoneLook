@@ -1,0 +1,46 @@
+[
+  {
+    "name": "rgthree-comfy",
+    "url": "https://cdn.comfy.org/rgthree/rgthree-comfy/1.0.2605082257/node.zip",
+    "sha256": "758398a121b67e2760067e305cbcc903e781401f3292d347b6e8fb7113c6152a",
+    "version": "1.0.2605082257"
+  },
+  {
+    "name": "krea2-enhancer",
+    "url": "https://codeload.github.com/perfectgf/ComfyUI-Krea2-Enhancer/zip/bcf96696fd8c662df5548d796a300f28d5511fc2",
+    "sha256": "667b5ddebc700e1ea1869bb0b7dfee5206996e56cff8d0c4212c3f53bf2a0e40",
+    "repository": "perfectgf/ComfyUI-Krea2-Enhancer",
+    "commit": "bcf96696fd8c662df5548d796a300f28d5511fc2",
+    "strip_root": true
+  },
+  {
+    "name": "comfyui-kjnodes",
+    "repository": "kijai/ComfyUI-KJNodes",
+    "commit": "2a64f592a9b27166642527dd42f759bc73431286",
+    "url": "https://codeload.github.com/kijai/ComfyUI-KJNodes/zip/2a64f592a9b27166642527dd42f759bc73431286",
+    "sha256": "c20a6a9c0b8611aa2f9d8fa5a2a2e6d84fd14867915b077bc5030ce257470ff4",
+    "strip_root": true
+  },
+  {
+    "name": "res4lyf",
+    "repository": "ClownsharkBatwing/RES4LYF",
+    "commit": "0dc91c00c4c3fb38e7874fcd7a2a327765e8882c",
+    "url": "https://codeload.github.com/ClownsharkBatwing/RES4LYF/zip/0dc91c00c4c3fb38e7874fcd7a2a327765e8882c",
+    "sha256": "60c88b2e7cd57365749ededeb996e74ab9689eded39f3c8139595b817aa39db9",
+    "strip_root": true
+  },
+  {
+    "name": "seedvr2_videoupscaler",
+    "version": "2.5.10",
+    "url": "https://cdn.comfy.org/ainvfx/seedvr2_videoupscaler/2.5.10/node.zip",
+    "sha256": "e259ab0d130426bb579c4390e986a531721fb5a6170c54d993e751618b6ebaf3"
+  },
+  {
+    "name": "koo-nodes-pack",
+    "repository": "kooailab/koo-nodes-pack",
+    "commit": "5655367671b95b1d7da58d6cce092b8c8d288282",
+    "url": "https://codeload.github.com/kooailab/koo-nodes-pack/zip/5655367671b95b1d7da58d6cce092b8c8d288282",
+    "sha256": "1537f4fbf92f488dea9f3fe1cf6f25af831dcbebff5bd0e5a19fc840814ebbbb",
+    "strip_root": true
+  }
+]

@@ -1,0 +1,1019 @@
+{
+  "id": "80d0140a-5e8f-4c32-8d75-b17d0f33f6c3",
+  "revision": 0,
+  "last_node_id": 36,
+  "last_link_id": 52,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "title": "Official Krea2 Turbo · INT8 ConvRot",
+      "pos": [
+        14,
+        62
+      ],
+      "size": [
+        520,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "models": [
+          {
+            "name": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "krea2_turbo_int8_convrot.safetensors",
+        "default"
+      ],
+      "color": "#334b60",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "title": "Official Qwen3-VL 4B · FP8",
+      "pos": [
+        14,
+        200
+      ],
+      "size": [
+        520,
+        126
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "models": [
+          {
+            "name": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "color": "#334b60",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "title": "Wan 2.1 VAE · FP32 weights",
+      "pos": [
+        14,
+        364
+      ],
+      "size": [
+        520,
+        88
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "models": [
+          {
+            "name": "Wan2_1_VAE_fp32.safetensors",
+            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan2_1_VAE_fp32.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "Wan2_1_VAE_fp32.safetensors"
+      ],
+      "color": "#334b60",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 4,
+      "type": "MarkdownNote",
+      "title": "START HERE · iPhone Photography",
+      "pos": [
+        14,
+        490
+      ],
+      "size": [
+        520,
+        184
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "## Native baseline\nSelect ONE realism LoRA, edit prompt, run. This fallback omits both AI upscalers."
+      ],
+      "color": "#334b60",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 5,
+      "type": "Power Lora Loader (rgthree)",
+      "title": "Power LoRA Loader · add ONE realism LoRA",
+      "pos": [
+        588,
+        62
+      ],
+      "size": [
+        520,
+        280
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "dir": 3,
+          "name": "clip",
+          "type": "CLIP",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "MODEL",
+          "shape": 3,
+          "type": "MODEL",
+          "links": [
+            3,
+            4
+          ]
+        },
+        {
+          "dir": 4,
+          "name": "CLIP",
+          "shape": 3,
+          "type": "CLIP",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Power Lora Loader (rgthree)",
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2605082257",
+        "Show Strengths": "Single Strength",
+        "Match": ""
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {},
+        ""
+      ],
+      "color": "#425b4e",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 6,
+      "type": "Krea2T-Enhancer-Advanced",
+      "title": "Krea2T Advanced · prompt adherence",
+      "pos": [
+        1122,
+        62
+      ],
+      "size": [
+        520,
+        150
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Krea2T-Enhancer-Advanced",
+        "cnr_id": "comfyui-krea2t-enhancer",
+        "aux_id": "perfectgf/ComfyUI-Krea2-Enhancer"
+      },
+      "widgets_values": [
+        true,
+        0.5,
+        1.0,
+        false
+      ],
+      "color": "#425b4e",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 7,
+      "type": "ComfySwitchNode",
+      "title": "Enhancer ON? · false = native",
+      "pos": [
+        1122,
+        250
+      ],
+      "size": [
+        520,
+        108
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "MODEL",
+          "link": 4
+        },
+        {
+          "name": "on_true",
+          "type": "MODEL",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "MODEL",
+          "links": [
+            50
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#425b4e",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 8,
+      "type": "MarkdownNote",
+      "title": "Style testing",
+      "pos": [
+        588,
+        380
+      ],
+      "size": [
+        520,
+        112
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "One style adapter at a time. Start at 0.8–1.0 unless its author recommends otherwise. Keep the same prompt and seed. Append only the documented trigger words."
+      ],
+      "color": "#425b4e",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 9,
+      "type": "CLIPTextEncode",
+      "title": "EDIT · describe the photograph",
+      "pos": [
+        1696,
+        62
+      ],
+      "size": [
+        520,
+        420
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            7,
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "A casual vertical iPhone snapshot of an adult woman sitting near a café window on an ordinary cloudy afternoon. She is wearing a slightly wrinkled grey knit sweater, with loose strands of hair and a relaxed, slightly uneven smile. The camera is held at arm’s length, a little off center and tilted. Natural skin variation, faint under-eye shadows and a little redness around the nose. Mixed window light and warm indoor lamps, realistic shadow transitions, ordinary phone exposure. Tables, cups and chairs are visible in the background, mostly in focus. The image feels like an unretouched everyday photo, not a posed studio portrait."
+      ],
+      "color": "#52415c",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 10,
+      "type": "ConditioningZeroOut",
+      "title": "Turbo · zero negative conditioning",
+      "pos": [
+        1696,
+        520
+      ],
+      "size": [
+        520,
+        72
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [],
+      "color": "#52415c",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 11,
+      "type": "MarkdownNote",
+      "title": "Prompt direction",
+      "pos": [
+        1696,
+        630
+      ],
+      "size": [
+        520,
+        124
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "Describe real light, framing, clothes, context and natural asymmetry. Avoid generic “8K, masterpiece, flawless skin, DSLR, cinematic” piles. No auto-captioning or separate LLM."
+      ],
+      "color": "#52415c",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 12,
+      "type": "EmptyLatentImage",
+      "title": "Base resolution · 4:5",
+      "pos": [
+        14,
+        788
+      ],
+      "size": [
+        520,
+        130
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            20
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        1536,
+        1920,
+        1
+      ],
+      "color": "#3e5268",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 13,
+      "type": "KSampler",
+      "title": "Turbo · 8 steps / CFG 1",
+      "pos": [
+        14,
+        956
+      ],
+      "size": [
+        520,
+        296
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 50
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 18
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 19
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        314159,
+        "fixed",
+        8,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "color": "#3e5268",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 14,
+      "type": "VAEDecode",
+      "title": "Decode once · native",
+      "pos": [
+        14,
+        1290
+      ],
+      "size": [
+        520,
+        86
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 21
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            23,
+            51,
+            52
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [],
+      "color": "#3e5268",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 15,
+      "type": "MarkdownNote",
+      "title": "Resolution / seed",
+      "pos": [
+        14,
+        1414
+      ],
+      "size": [
+        520,
+        125
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "1536×1920 = native quality baseline. Try 1280×1600 for faster runs; 1024×1280 only for rough testing. Use dimensions divisible by 16. Set seed behavior to randomize after A/B testing."
+      ],
+      "color": "#3e5268",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 22,
+      "type": "PreviewImage",
+      "title": "BASE PHOTO · inspect before upscale",
+      "pos": [
+        588,
+        606
+      ],
+      "size": [
+        1054,
+        665
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 23
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [],
+      "color": "#40575c",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 23,
+      "type": "MarkdownNote",
+      "title": "Quality checkpoint",
+      "pos": [
+        588,
+        1309
+      ],
+      "size": [
+        1054,
+        100
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "If this preview looks waxy, fix the LoRA or prompt before upscaling. Do not use restoration to hide bad generation."
+      ],
+      "color": "#40575c",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 34,
+      "type": "SaveImage",
+      "title": "FINAL · full-resolution PNG master",
+      "pos": [
+        1696,
+        868
+      ],
+      "size": [
+        520,
+        675
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 51
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "Krea2_iPhone/master"
+      ],
+      "color": "#5b4a41",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 35,
+      "type": "SaveImageKJ",
+      "title": "SOCIAL · JPEG quality 93",
+      "pos": [
+        1696,
+        1581
+      ],
+      "size": [
+        520,
+        220
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 52
+        },
+        {
+          "name": "caption",
+          "type": "STRING",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "filename",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImageKJ",
+        "cnr_id": "comfyui-kjnodes",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "Krea2_iPhone/social",
+        "output",
+        ".txt",
+        "jpeg (no metadata)",
+        93
+      ],
+      "color": "#5b4a41",
+      "bgcolor": "#202b32"
+    },
+    {
+      "id": 36,
+      "type": "MarkdownNote",
+      "title": "Output choice",
+      "pos": [
+        1696,
+        1839
+      ],
+      "size": [
+        520,
+        135
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "Native output only. PNG master and JPEG sharing copy."
+      ],
+      "color": "#5b4a41",
+      "bgcolor": "#202b32"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      5,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      2,
+      0,
+      5,
+      1,
+      "CLIP"
+    ],
+    [
+      3,
+      5,
+      0,
+      6,
+      0,
+      "MODEL"
+    ],
+    [
+      4,
+      5,
+      0,
+      7,
+      0,
+      "MODEL"
+    ],
+    [
+      5,
+      6,
+      0,
+      7,
+      1,
+      "MODEL"
+    ],
+    [
+      6,
+      5,
+      1,
+      9,
+      0,
+      "CLIP"
+    ],
+    [
+      7,
+      9,
+      0,
+      10,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      18,
+      9,
+      0,
+      13,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      19,
+      10,
+      0,
+      13,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      20,
+      12,
+      0,
+      13,
+      3,
+      "LATENT"
+    ],
+    [
+      21,
+      13,
+      0,
+      14,
+      0,
+      "LATENT"
+    ],
+    [
+      22,
+      3,
+      0,
+      14,
+      1,
+      "VAE"
+    ],
+    [
+      23,
+      14,
+      0,
+      22,
+      0,
+      "IMAGE"
+    ],
+    [
+      50,
+      7,
+      0,
+      13,
+      0,
+      "MODEL"
+    ],
+    [
+      51,
+      14,
+      0,
+      34,
+      0,
+      "IMAGE"
+    ],
+    [
+      52,
+      14,
+      0,
+      35,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "01 · MODELS / START",
+      "bounding": [
+        0,
+        0,
+        548,
+        700
+      ],
+      "color": "#334b60",
+      "font_size": 22,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "02 · STYLE / ENHANCER",
+      "bounding": [
+        574,
+        0,
+        1082,
+        518
+      ],
+      "color": "#425b4e",
+      "font_size": 22,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "03 · MANUAL PROMPT",
+      "bounding": [
+        1682,
+        0,
+        548,
+        780
+      ],
+      "color": "#52415c",
+      "font_size": 22,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "04 · GENERATION",
+      "bounding": [
+        0,
+        726,
+        548,
+        839
+      ],
+      "color": "#3e5268",
+      "font_size": 22,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "05 · BASE PREVIEW",
+      "bounding": [
+        574,
+        544,
+        1082,
+        891
+      ],
+      "color": "#40575c",
+      "font_size": 22,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "06 · FINAL OUTPUT",
+      "bounding": [
+        1682,
+        806,
+        548,
+        1194
+      ],
+      "color": "#5b4a41",
+      "font_size": 22,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.62,
+      "offset": [
+        20,
+        20
+      ]
+    }
+  },
+  "version": 0.4
+}

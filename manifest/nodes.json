@@ -1,0 +1,450 @@
+[
+  {
+    "workflow": "Original",
+    "id": 1,
+    "type": "UNETLoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 2,
+    "type": "CLIPLoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 3,
+    "type": "VAELoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 4,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 5,
+    "type": "Power Lora Loader (rgthree)",
+    "mode": 0,
+    "pack": "rgthree-comfy",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 6,
+    "type": "Krea2T-Enhancer-Advanced",
+    "mode": 0,
+    "pack": "krea2-enhancer",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 7,
+    "type": "ComfySwitchNode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 8,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 9,
+    "type": "CLIPTextEncode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 10,
+    "type": "ConditioningZeroOut",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 11,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 12,
+    "type": "EmptyLatentImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 13,
+    "type": "KSampler",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 14,
+    "type": "VAEDecode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 15,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 22,
+    "type": "PreviewImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 23,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 24,
+    "type": "UpscaleModelLoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 25,
+    "type": "ImageUpscaleWithModel",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 26,
+    "type": "ImageScaleBy",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 27,
+    "type": "ComfySwitchNode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 28,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 29,
+    "type": "VRAM_Debug",
+    "mode": 0,
+    "pack": "comfyui-kjnodes",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 30,
+    "type": "SeedVR2LoadDiTModel",
+    "mode": 0,
+    "pack": "seedvr2_videoupscaler",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 31,
+    "type": "SeedVR2LoadVAEModel",
+    "mode": 0,
+    "pack": "seedvr2_videoupscaler",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 32,
+    "type": "SeedVR2VideoUpscaler",
+    "mode": 0,
+    "pack": "seedvr2_videoupscaler",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 33,
+    "type": "ComfySwitchNode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 34,
+    "type": "SaveImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 35,
+    "type": "SaveImageKJ",
+    "mode": 0,
+    "pack": "comfyui-kjnodes",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 36,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Original",
+    "id": 37,
+    "type": "ModelSamplingAuraFlow",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 38,
+    "type": "ClownOptions_DetailBoost_Beta",
+    "mode": 0,
+    "pack": "res4lyf",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 39,
+    "type": "ClownsharKSampler_Beta",
+    "mode": 0,
+    "pack": "res4lyf",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 40,
+    "type": "ClownsharkChainsampler_Beta",
+    "mode": 0,
+    "pack": "res4lyf",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 41,
+    "type": "ComfySwitchNode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Original",
+    "id": 42,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 1,
+    "type": "UNETLoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 2,
+    "type": "CLIPLoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 3,
+    "type": "VAELoader",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 4,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 5,
+    "type": "Power Lora Loader (rgthree)",
+    "mode": 0,
+    "pack": "rgthree-comfy",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 6,
+    "type": "Krea2T-Enhancer-Advanced",
+    "mode": 0,
+    "pack": "krea2-enhancer",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 7,
+    "type": "ComfySwitchNode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 8,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 9,
+    "type": "CLIPTextEncode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 10,
+    "type": "ConditioningZeroOut",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 11,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 12,
+    "type": "EmptyLatentImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 13,
+    "type": "KSampler",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 14,
+    "type": "VAEDecode",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 15,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 22,
+    "type": "PreviewImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 23,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 34,
+    "type": "SaveImage",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 35,
+    "type": "SaveImageKJ",
+    "mode": 0,
+    "pack": "comfyui-kjnodes",
+    "kind": "backend"
+  },
+  {
+    "workflow": "Baseline",
+    "id": 36,
+    "type": "MarkdownNote",
+    "mode": 0,
+    "pack": "ComfyUI",
+    "kind": "frontend"
+  }
+]
